@@ -21,9 +21,10 @@
       ];
 
       upstream_dns = [
-        "1.1.1.1"
-        "8.8.8.8"
-        "tls://dns.google"
+        #"1.1.1.1"
+        #"8.8.8.8"
+        #"tls://dns.google"
+        "192.168.98.1"
       ];
 
       bootstrap_dns = [
