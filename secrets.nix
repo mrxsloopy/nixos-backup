@@ -6,4 +6,8 @@ in
   "secrets/ups-passwd.age" = {
     publicKeys = [ server01 mrxsloopy ];
   };
+
+  "secrets/openrouter-api.age" = {
+    publicKeys = [ server01 mrxsloopy ];
+  };
 }

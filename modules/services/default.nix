@@ -8,5 +8,7 @@
     ./caddy.nix
     ./forgejo.nix
     ./adguardhome.nix
+    ./podman.nix
+    ./open-webui.nix
   ];
 }
