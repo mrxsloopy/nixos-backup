@@ -10,6 +10,7 @@
     environment = {
       OPENAI_API_BASE_URL = "https://openrouter.ai/api/v1";
       WEBUI_AUTH = "true";
+      RAG_EMBEDDING_ENGINE = "";
     };
     environmentFiles = [ config.age.secrets."openrouter-api".path ];
   };
