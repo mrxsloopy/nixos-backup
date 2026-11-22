@@ -3,6 +3,6 @@
 {
   virtualisation.podman = {
     enable = true;
-    defaultNetworkSettings.dns_enabled = true;
+    defaultNetwork.dns_enabled = true;
   };
 }
