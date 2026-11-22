@@ -13,5 +13,9 @@
       RAG_EMBEDDING_ENGINE = "";
     };
     environmentFiles = [ config.age.secrets."openrouter-api".path ];
+
+    extraOptions = [
+      "--dns=192.168.98.245" # local dns server
+    ];
   };
 }
