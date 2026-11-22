@@ -5,7 +5,7 @@
 
   virtualisation.oci-containers.containers.open-webui = {
     image = "ghcr.io/open-webui/open-webui:main";
-    ports = [ "127.0.0.1:8080:8080" ];
+    ports = [ "0.0.0.0:8080:8080" ];
     volumes = [ "/var/lib/open-webui:/app/backend/data" ];
     environment = {
       OPENAI_API_BASE_URL = "https://openrouter.ai/api/v1";

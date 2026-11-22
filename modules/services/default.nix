@@ -10,5 +10,6 @@
     ./adguardhome.nix
     ./podman.nix
     ./open-webui.nix
+    ./avahi.nix
   ];
 }
