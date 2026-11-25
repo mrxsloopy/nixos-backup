@@ -5,7 +5,7 @@
 
   virtualisation.oci-containers.containers.searxng = {
     image = "docker.io/searxng/searxng:latest";
-    ports = [ "127.0.0.1:8888:8080" ];
+    ports = [ "0.0.0.0:8888:8080" ];
     volumes = [ "/var/lib/searxng:/etc/searxng" ];
     environment = {
       SEARXNG_BASE_URL = "http://localhost:8888/";
