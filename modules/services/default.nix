@@ -11,5 +11,6 @@
     ./podman.nix
     ./open-webui.nix
     ./avahi.nix
+    ./searxng.nix
   ];
 }
