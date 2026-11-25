@@ -10,4 +10,8 @@ in
   "secrets/openrouter-api.age" = {
     publicKeys = [ server01 mrxsloopy ];
   };
+
+  "secrets/searxng-secret.age" = {
+    publicKeys = [ server01 mrxsloopy ];
+  };
 }
