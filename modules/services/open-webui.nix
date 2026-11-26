@@ -4,7 +4,7 @@
   age.secrets."openrouter-api".file = ../../secrets/openrouter-api.age;
 
   virtualisation.oci-containers.containers.open-webui = {
-    image = "ghcr.io/open-webui/open-webui:main";
+    image = "ghcr.io/open-webui/open-webui:v0.13.5"; # :main
     ports = [ "0.0.0.0:8080:8080" ];
     volumes = [ "/var/lib/open-webui:/app/backend/data" ];
     environment = {
