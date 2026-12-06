@@ -23,5 +23,6 @@
     dig
     rsync
     openssl
+    bottom
   ];
 }
